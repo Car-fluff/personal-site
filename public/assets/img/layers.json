@@ -1,0 +1,29 @@
+{
+ "scene_css": [
+  886,
+  928
+ ],
+ "layers": {
+  "cat-sleeping": {
+   "x_css": 447.5,
+   "y_css": 52.5,
+   "w_css": 166.5,
+   "h_css": 79.5,
+   "file_px": [
+    666,
+    318
+   ]
+  },
+  "plant-top-shelf": {
+   "x_css": 710.0,
+   "y_css": 34.0,
+   "w_css": 150.0,
+   "h_css": 406.0,
+   "file_px": [
+    600,
+    1624
+   ]
+  }
+ },
+ "note": "x/y/w/h in CSS px within the 886x928 scene box; layer files are 2x"
+}

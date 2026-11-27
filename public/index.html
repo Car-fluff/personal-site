@@ -3,13 +3,99 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Carolyn Ng</title>
-  <style>
-    html, body { height: 100%; margin: 0; }
-    body { display: grid; place-items: center; font-family: system-ui, sans-serif; background: #fff; color: #111; }
-  </style>
+  <title>Carolyn Ng — Design Engineering, Imperial College London</title>
+  <meta name="description" content="Carolyn Ng is a Design Engineering student at Imperial College London, open to summer 2027 internships.">
+  <meta name="theme-color" content="#F5F8FA">
+  <link rel="preload" href="assets/fonts/ibm-plex-serif-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/landing.css">
 </head>
 <body>
-  <p>Carolyn Ng &mdash; site coming soon.</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="sun" aria-hidden="true"></div>
+  <div class="stage" id="stage">
+    <header class="site-header">
+      <nav class="nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <div class="has-menu" id="projects-menu">
+          <button class="nav-link" type="button" aria-expanded="false" aria-controls="projects-list" aria-haspopup="true">
+            Projects
+            <svg class="chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
+          </button>
+          <ul class="dropdown" id="projects-list">
+            <li><a href="projects/engineering.html">Engineering Projects</a></li>
+            <li><a href="projects/data-science.html">Data Science and AI/ML</a></li>
+            <li><a href="projects/case-analysis.html">Case Analysis</a></li>
+          </ul>
+        </div>
+        <a href="assets/Carolyn-Ng-CV.pdf">CV / Resume</a>
+        <a href="beyond-work.html">Beyond Work</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="mode-toggle" role="group" aria-label="Site mode">
+        <button type="button" data-mode="work" aria-pressed="true">Work</button>
+        <button type="button" data-mode="life" aria-pressed="false">Life</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="headline">
+        <p class="eyebrow">Design Engineering &nbsp;·&nbsp; Imperial College London</p>
+        <h1 class="headline" id="headline">hi, I'm <em>Carolyn</em></h1>
+        <p class="intro">I turn scattered data and rough ideas into systems people can trust.</p>
+        <p class="support">I like taking things apart, whether it's a dataset, a braking system or a business. Then I build something better with what I learn. I study Design Engineering and work across hardware, code, machine learning and strategy.</p>
+        <p class="availability"><span class="dot" aria-hidden="true"></span>Open to summer 2027 internships</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="projects/engineering.html">View my work <span aria-hidden="true">→</span></a>
+          <a class="btn btn-secondary" href="assets/Carolyn-Ng-CV.pdf" download>Download CV</a>
+        </div>
+        <div class="find">
+          <h2>FIND ME</h2>
+          <ul>
+            <li>Email: <a href="mailto:carolynng1123@gmail.com">carolynng1123@gmail.com</a></li>
+            <li>LinkedIn: <a href="https://www.linkedin.com/in/carolyn-ng-498036290/" target="_blank" rel="noopener">https://www.linkedin.com/in/carolyn-ng-498036290/</a></li>
+            <li>GitHub: <a href="https://github.com/Car-fluff" target="_blank" rel="noopener">https://github.com/Car-fluff</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="scene">
+        <div class="scene-art" id="scene-art">
+          <img class="base" src="assets/img/scene-base.webp" width="1772" height="1856" alt="Illustrated desk with a monitor showing charts, a notebook, a mug, shelves with books and a framed certificate, and a blue bean bag.">
+          <img class="plant-top" src="assets/img/plant-top-shelf.webp" width="600" height="1624" alt="">
+          <img class="cat" id="cat" src="assets/img/cat-sleeping.webp" width="666" height="318" alt="A black cat sleeping on the top shelf. Click to say hello." role="button" tabindex="0">
+          <div class="cloud-glow" aria-hidden="true"></div>
+        </div>
+        <span class="cat-bubble" id="cat-bubble" aria-hidden="true">♥</span>
+
+        <div class="hotspots">
+          <div class="hotspot" style="--x:53.05%;--y:26.68%;--cx:45.82%;--cy:16.81%">
+            <a class="pin" href="certificates.html" aria-label="Certificates: qualifications"></a>
+            <a class="card" href="certificates.html" tabindex="-1" aria-hidden="true"><strong>Certificates</strong><span>Qualifications ↗</span></a>
+          </div>
+          <div class="hotspot" style="--x:68.51%;--y:26.68%;--cx:58.92%;--cy:31.02%">
+            <a class="pin" href="projects/engineering.html" aria-label="Engineering Projects: see all work"></a>
+            <a class="card" href="projects/engineering.html" tabindex="-1" aria-hidden="true"><strong>Engineering Projects</strong><span>See all work ↗</span></a>
+          </div>
+          <div class="hotspot" style="--x:49.89%;--y:46.96%;--cx:40.52%;--cy:51.84%">
+            <a class="pin" href="projects/data-science.html" aria-label="Data Science, AI/ML: open all projects"></a>
+            <a class="card" href="projects/data-science.html" tabindex="-1" aria-hidden="true"><strong>Data Science, AI/ML</strong><span>Open all projects ↗</span></a>
+          </div>
+          <div class="hotspot" style="--x:21.90%;--y:60.09%;--cx:15.01%;--cy:63.12%">
+            <a class="pin" href="projects/case-analysis.html" aria-label="Case analysis: open cases"></a>
+            <a class="card" href="projects/case-analysis.html" tabindex="-1" aria-hidden="true"><strong>Case analysis</strong><span>Open cases ↗</span></a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <p class="footer-hint" id="footer-hint"><span class="dot" aria-hidden="true"></span>Explore the desk &nbsp;·&nbsp; everything highlighted is clickable</p>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>
